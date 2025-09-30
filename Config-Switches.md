@@ -30,6 +30,7 @@
 ## MMU Config Switch 8
  - "0" : Enable PMMU
  - "1" : Disable PMMU
-## ALTRAM
+## ALTRAM Config Switch 9
  - "0" : Disable ALTRAM
  - "1" : Enable ALTRAM
+## unsused Config Switch 10
