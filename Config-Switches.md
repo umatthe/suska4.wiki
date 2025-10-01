@@ -1,4 +1,4 @@
-![switches](config_switches.jpg)
+![switches](config_switch.jpg)
 ## Notation
 - Switch Upper Position == 1
 - Switch Lower Position == 0
