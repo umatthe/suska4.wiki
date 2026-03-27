@@ -12,6 +12,6 @@
 ## FPGA Core
 After the Update of the Core the Falcon will boot SCSI (no ACSI boot anymore). Therefore a new EmuTOS is needed see below.
 ## Operation System Flash
-The EmuTOS that did boot the ACSI-Falcon wont boot from SCSI, so a new EmuTOS is needed. A standard EmuTOS should be ok. We will prowide EmuTOS file that can be used to flash using the FPGA-Shell.
+The EmuTOS that did boot the ACSI-Falcon wont boot from SCSI, so a new EmuTOS is needed. A standard EmuTOS should be ok. We will provide EmuTOS file that can be used to flash using the FPGA-Shell.
 ## AVR Firmware (optional)
 The new AVR Firmware is an optional update that unlocks the handling of the Cartridge Slots and the selective erasing/writing of the Flashes.
