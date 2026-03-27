@@ -2,7 +2,7 @@
 - some CPU-Fixes
 - SCSI-Gigafile connected to WF5380 (Falcon SCSI-Chip)
 - 16 512k Slots in Flash for Cartridges
-- Bankswitching of Falcon Cartridge Space possible (512k ROMDISK)
+- Bankswitching of Falcon Cartridge Space possible (example 512k ROMDISK with USB-Driver)
 - The Flash for TOS and Cartridges can now be erased/written in 512k portions
 # What equippment is needed to perform the update
 - UART-Adapter to communicate with the FPGA-Shell
