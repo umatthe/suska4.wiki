@@ -6,7 +6,7 @@
 - The Flash for TOS and Cartridges can now be erased/written in 512k portions
 # What equippment is needed to perform the update
 - UART-Adapter to communicate with the FPGA-Shell
-- USB-Blaster for the Core update (can alternatively be done with FPGA-Shell too see "tbd" )
+- USB-Blaster for the Core update (can alternatively be done with FPGA-Shell too see [FPGA Update](https://github.com/umatthe/suska4/tree/main/Configware))
 - AVRISP to update the AVR-Firmware.
 # What need to be updated
 ## FPGA Core
