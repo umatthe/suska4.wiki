@@ -8,7 +8,7 @@
 - UART-Adapter to communicate with the FPGA-Shell
 - USB-Blaster for the Core update (can alternatively be done with FPGA-Shell too see [FPGA Update](https://github.com/umatthe/suska4/tree/main/Configware))
 - AVRISP to update the AVR-Firmware.
-# What need to be updated
+# What needs to be updated
 ## FPGA Core
 After the Update of the Core the Falcon will boot SCSI (no ACSI boot anymore). Therefore a new EmuTOS is needed see below.
 ## Operation System Flash
