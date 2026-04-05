@@ -9,9 +9,9 @@
 - USB-Blaster for the Core update (can alternatively be done with FPGA-Shell too see [FPGA Update](https://github.com/umatthe/suska4/tree/main/Configware))
 - AVRISP to update the AVR-Firmware.
 # What needs to be updated
-## FPGA Core
+## FPGA Core ([Downloads](https://github.com/umatthe/suska4/tree/main/Configware))
 After the Update of the Core the Falcon will boot SCSI (no ACSI boot anymore). Therefore a new EmuTOS is needed see below.
-## Operation System Flash
+## Operation System Flash ([Downloads](https://github.com/umatthe/suska4/tree/main/Tos))
 The EmuTOS that did boot the ACSI-Falcon wont boot from SCSI, so a new EmuTOS is needed. A standard EmuTOS should be ok. We will provide EmuTOS file that can be used to flash using the FPGA-Shell.
-## AVR Firmware (optional)
-The new AVR Firmware is an optional update that unlocks the handling of the Cartridge Slots and the selective erasing/writing of the Flashes. Follow this link for details: [Current AVR Firmware](https://github.com/umatthe/suska4/tree/main/Firmware).
+## AVR Firmware ([Downloads](https://github.com/umatthe/suska4/tree/main/Firmware) optional)
+The new AVR Firmware is an optional update that unlocks the handling of the Cartridge Slots and the selective erasing/writing of the Flashes.
